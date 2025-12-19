@@ -1,0 +1,25 @@
+limite = 3x 500 reais
+
+se não tiver saldo avisar 
+
+saques armazenados e exibidos na operação de extrato
+
+3 funções
+
+saque 
+depósito 
+extrato
+
+exibir saldo atual da conta no extrato
+
+usuario:
+nome, data de nascimento, cpf, endereço: {
+    logadouro, bairro, cidade/sigla estado
+}
+cpf unico (somente n)
+
+contas em lista
+numero conta sequencial inicial 1
+num agencia fixo 0001
+usuario pode ter mais de uma conta
+cada conta só tem um usuario
